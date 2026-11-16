@@ -2,10 +2,10 @@
 
 Clean, generic BotFather client for Telegram bot creation. Drives the official
 [@BotFather](https://t.me/botfather) over **any** MTProto client that exposes a
-minimal message surface — no session storage, no keyring, no phone, no estate
+minimal message surface — no session storage, no keyring, no phone, no Pens
 wiring. The caller owns the authenticated client and the resulting token.
 
-Companion to the estate's private TaaS operator (arroyo); this package is the
+Companion to the Pens's private TaaS operator (arroyo); this package is the
 shareable capability layer, per the serum public/private split: **public =
 the thin contract, private = the operational wiring.**
 

@@ -1,7 +1,7 @@
 {
   "name": "@toxicwind/botfather-lib",
   "version": "0.1.0",
-  "description": "Clean generic BotFather client — drive Telegram bot creation over any MTProto client. No session storage, no keyring, no estate wiring.",
+  "description": "Clean generic BotFather client — drive Telegram bot creation over any MTProto client. No session storage, no keyring, no Pens wiring.",
   "license": "MIT",
   "type": "module",
   "main": "src/index.ts",

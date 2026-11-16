@@ -3,7 +3,7 @@
  *
  * Drives Telegram's official @BotFather over any MTProto client that
  * exposes a minimal message surface (sendMessage + getMessages). No session
- * storage, no keyring, no phone, no estate wiring — the caller owns the
+ * storage, no keyring, no phone, no Pens wiring — the caller owns the
  * authenticated client.
  *
  * Security: only the OFFICIAL BotFather peer id may supply credentials.
