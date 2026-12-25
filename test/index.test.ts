@@ -24,8 +24,8 @@ function fakeClient(replies: Array<{ message?: string; senderId?: unknown }>): B
 
 describe("withBotSuffix", () => {
 	it("appends _bot when missing", () => {
-		expect(withBotSuffix("my_estate_bot")).toBe("my_estate_bot");
-		expect(withBotSuffix("estate_coyote")).toBe("estate_coyote_bot");
+		expect(withBotSuffix("my_pens_bot")).toBe("my_pens_bot");
+		expect(withBotSuffix("pens_coyote")).toBe("pens_coyote_bot");
 	});
 	it("is case-insensitive on the suffix", () => {
 		expect(withBotSuffix("MyBot")).toBe("MyBot");
